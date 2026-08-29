@@ -1,6 +1,8 @@
 # Git Practice Project
 
 **Name:** Md. Raduan Hasan
+**GitHub Username:** raduanhasan
+**Repository Link (Public):**git@github.com:raduanhasan/git-practice-raduan.git
 
 ## What this project does
 This is a practice project to learn Git and GitHub — creating branches,
