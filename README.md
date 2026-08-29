@@ -1,6 +1,6 @@
 # Git Practice Project
 
-**Name:** Raduan Hasan
+**Name:** Md. Raduan Hasan
 
 ## What this project does
 This is a practice project to learn Git and GitHub — creating branches,
